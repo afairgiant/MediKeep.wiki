@@ -1,57 +1,28 @@
-# MediKeep Wiki
+# Navigation
 
-## 🏠 Home
-* **[Home](Home)**
-* **[Documentation Index](Documentation-Index)**
+### Getting Started
+- [[Home|Home]]
+- [[Documentation Index|Documentation-Index]]
+- [[Quick Start Guide|Quick-Start-Guide]]
 
----
+### Technical Documentation
+- [[Architecture|Architecture]]
+- [[API Reference|API-Reference]]
+- [[Database Schema|Database-Schema]]
 
-## 📚 Getting Started
-* **[Quick Start Guide](Quick-Start)**
-  * Development Setup
-  * Docker Setup
-  * Troubleshooting
+### Operations
+- [[Deployment Guide|Deployment-Guide]]
+- [[Contributing Guide|Contributing-Guide]]
 
----
-
-## 🏗️ Core Documentation
-* **[Architecture](Architecture)**
-  * System Overview
-  * Frontend Architecture
-  * Backend Architecture
-  * Database Design
-
-* **[API Reference](API-Reference)**
-  * Authentication
-  * Endpoints
-  * Request/Response
-
-* **[Database Schema](Database-Schema)**
-  * Tables Reference
-  * Relationships
-  * Migrations
+### Features
+- [[SSO Quick Start|SSO-Quick-Start]]
+- [[SSO Setup Guide|SSO-Setup-Guide]]
+- [[Patient Sharing API|Patient-Sharing-API]]
+- [[Patient Sharing Workflow|Patient-Sharing-Workflow]]
 
 ---
 
-## 🚀 Deployment
-* **[Deployment Guide](Deployment)**
-  * Docker Deployment
-  * Cloud Deployment
-  * Configuration
-  * Security
-
----
-
-## 🤝 Contributing
-* **[Contributing Guide](Contributing)**
-  * Code Standards
-  * Development Workflow
-  * Testing
-  * Pull Requests
-
----
-
-## 🔗 External Links
-* [Main Repository](https://github.com/afairgiant/MediKeep)
-* [Issues](https://github.com/afairgiant/MediKeep/issues)
-* [Discussions](https://github.com/afairgiant/MediKeep/discussions)
+**Resources**
+- [GitHub Repository](https://github.com/afairgiant/MediKeep)
+- [Report an Issue](https://github.com/afairgiant/MediKeep/issues)
+- [Discussions](https://github.com/afairgiant/MediKeep/discussions)

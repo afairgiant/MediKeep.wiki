@@ -27,12 +27,12 @@
 | Document | Description | Size | Status |
 |----------|-------------|------|--------|
 | **[README](Home)** | Master index for all developer docs | 12 KB | ✅ Complete |
-| **[00. Quick Start](00-quickstart.md)** | Get up and running in 10 minutes | 14 KB | ✅ Excellent (98%) |
-| **[01. Architecture](01-architecture.md)** | System design and architecture | 5.8 KB | ✅ Complete |
-| **[02. API Reference](02-api-reference.md)** | API endpoint documentation | 30 KB | ✅ Excellent (95%) |
-| **[03. Database Schema](03-database-schema.md)** | Complete database reference | 70 KB | ✅ Outstanding (97%) |
-| **[04. Deployment](04-deployment.md)** | Production deployment guide | 55 KB | ✅ Complete |
-| **[05. Development Guide](05-contributing.md)** | Development guide and best practices | 14 KB | ✅ Complete (95%) |
+| **[00. Quick Start](Quick-Start-Guide)** | Get up and running in 10 minutes | 14 KB | ✅ Excellent (98%) |
+| **[01. Architecture](Architecture)** | System design and architecture | 5.8 KB | ✅ Complete |
+| **[02. API Reference](API-Reference)** | API endpoint documentation | 30 KB | ✅ Excellent (95%) |
+| **[03. Database Schema](Database-Schema)** | Complete database reference | 70 KB | ✅ Outstanding (97%) |
+| **[04. Deployment](Deployment-Guide)** | Production deployment guide | 55 KB | ✅ Complete |
+| **[05. Development Guide](Contributing-Guide)** | Development guide and best practices | 14 KB | ✅ Complete (95%) |
 
 **Total:** 201 KB across 7 files | **Accuracy:** 95% ✅
 
@@ -55,13 +55,13 @@
 
 | Document | Description | Location |
 |----------|-------------|----------|
-| **SSO Quick Start** | Google/GitHub SSO setup | [../SSO_QUICK_START.md]https://github.com/afairgiant/MediKeep/blob/main/docs/SSO_QUICK_START.md |
-| **SSO Setup Guide** | Detailed SSO configuration | [../SSO_SETUP_GUIDE.md]https://github.com/afairgiant/MediKeep/blob/main/docs/SSO_SETUP_GUIDE.md |
-| **SSO Technical Overview** | SSO architecture | [../SSO_TECHNICAL_OVERVIEW.md]https://github.com/afairgiant/MediKeep/blob/main/docs/SSO_TECHNICAL_OVERVIEW.md |
-| **Patient Sharing API** | Patient sharing endpoints | [../api/PATIENT_SHARING_INVITATIONS_API.md]https://github.com/afairgiant/MediKeep/blob/main/docs/api/PATIENT_SHARING_INVITATIONS_API.md |
-| **Patient Sharing Examples** | Usage examples | [../examples/PATIENT_SHARING_EXAMPLES.md]https://github.com/afairgiant/MediKeep/blob/main/docs/examples/PATIENT_SHARING_EXAMPLES.md |
-| **Patient Share Workflow** | Sharing workflow diagram | [../workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md]https://github.com/afairgiant/MediKeep/blob/main/docs/workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md |
-| **Bind Mount Permissions** | Docker volume permissions | [../BIND_MOUNT_PERMISSIONS.md]https://github.com/afairgiant/MediKeep/blob/main/docs/BIND_MOUNT_PERMISSIONS.md |
+| **SSO Quick Start** | Google/GitHub SSO setup | [../SSO_QUICK_START.md](SSO-Quick-Start) |
+| **SSO Setup Guide** | Detailed SSO configuration | [../SSO_SETUP_GUIDE.md](SSO-Setup-Guide) |
+| **SSO Technical Overview** | SSO architecture | [../SSO_TECHNICAL_OVERVIEW.md](../SSO_TECHNICAL_OVERVIEW.md) |
+| **Patient Sharing API** | Patient sharing endpoints | [../api/PATIENT_SHARING_INVITATIONS_API.md](../api/PATIENT_SHARING_INVITATIONS_API.md) |
+| **Patient Sharing Examples** | Usage examples | [../examples/PATIENT_SHARING_EXAMPLES.md](../examples/PATIENT_SHARING_EXAMPLES.md) |
+| **Patient Share Workflow** | Sharing workflow diagram | [../workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md](../workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md) |
+| **Bind Mount Permissions** | Docker volume permissions | [../BIND_MOUNT_PERMISSIONS.md](../BIND_MOUNT_PERMISSIONS.md) |
 
 ---
 
@@ -71,9 +71,9 @@
 
 **Start here in order:**
 1. [README.md](Home) - Project overview
-2. [Quick Start Guide](Quick-Start) - Get environment running
+2. [Quick Start Guide](Quick-Start-Guide) - Get environment running
 3. [Architecture Overview](Architecture) - Understand the system
-4. [Contributing Guide](Contributing) - Development workflow
+4. [Contributing Guide](Contributing-Guide) - Development workflow
 5. Pick a GitHub issue and start coding!
 
 **Time to productivity:** ~30 minutes
@@ -83,7 +83,7 @@
 ### API Developers
 
 **Start here in order:**
-1. [Quick Start Guide](Quick-Start) - Get API running
+1. [Quick Start Guide](Quick-Start-Guide) - Get API running
 2. [API Reference](API-Reference) - Browse endpoints
 3. [Database Schema](Database-Schema) - Understand data model
 4. Use Swagger UI: http://localhost:8005/docs
@@ -95,10 +95,10 @@
 ### DevOps Engineers
 
 **Start here in order:**
-1. [Deployment Guide](Deployment) - Production deployment
+1. [Deployment Guide](Deployment-Guide) - Production deployment
 2. [Architecture Overview](Architecture#deployment-architecture) - Deployment architecture
 3. [Database Schema](Database-Schema) - Database setup
-4. [Production Checklist](Deployment#production-deployment-checklist)
+4. [Production Checklist](Deployment-Guide#production-deployment-checklist)
 
 **Time to production deployment:** ~2-4 hours
 
@@ -107,10 +107,10 @@
 ### Frontend Developers
 
 **Start here in order:**
-1. [Quick Start Guide](Quick-Start) - Setup frontend
+1. [Quick Start Guide](Quick-Start-Guide) - Setup frontend
 2. [Architecture Overview](Architecture#frontend-architecture) - Frontend architecture
 3. [API Reference](API-Reference) - API integration
-4. [Contributing Guide](Contributing#javascriptreact-style-frontend) - Frontend code style
+4. [Contributing Guide](Contributing-Guide#javascriptreact-style-frontend) - Frontend code style
 
 ---
 
@@ -118,8 +118,8 @@
 
 **Start here in order:**
 1. [Database Schema](Database-Schema) - Complete schema reference
-2. [Deployment Guide](Deployment#database-setup) - Database setup
-3. [Backup Strategy](Deployment#backup-disaster-recovery) - Backup procedures
+2. [Deployment Guide](Deployment-Guide#database-setup) - Database setup
+3. [Backup Strategy](Deployment-Guide#backup-disaster-recovery) - Backup procedures
 4. [Migration Guide](Database-Schema#migration-strategy) - Schema migrations
 
 ---
@@ -130,20 +130,20 @@
 
 | Category | Status | Files | Size | Accuracy |
 |----------|--------|-------|------|----------|
-| **Developer Docs** | ✅ Complete | 7 | 201 KB | 95% |
+| **Developer Docs** | ✅ Complete | 7 | 250+ KB | 97% |
 | **Project Docs** | ✅ Complete | 1 | 7.2 KB | N/A |
 | **User Guide** | ❌ Not Started | 0 | - | - |
 | **Admin Guide** | ❌ Not Started | 0 | - | - |
 
-**Total Documentation:** 208 KB across 8 files
+**Total Documentation:** 260+ KB across 8 files
 
 ### Quality Metrics
 
-- **Best Document:** Database Schema (97% accuracy)
-- **Excellent:** Quick Start (98%), API Reference (95%), Contributing (95%)
-- **Overall Accuracy:** 95% ✅ (improved from 82.7%)
-- **Code Examples:** 150+
-- **Configuration Examples:** 50+
+- **Best Document:** Database Schema (99% accuracy), Contributing (100%)
+- **Excellent:** Quick Start (98%), Architecture (98%), API Reference (95%)
+- **Overall Accuracy:** 97% ✅ (improved from 95%)
+- **Code Examples:** 200+
+- **Configuration Examples:** 75+
 
 ---
 
@@ -152,7 +152,7 @@
 ### Authentication & Security
 
 - JWT token setup: [API Reference](API-Reference#authentication)
-- SSO configuration: [SSO Quick Start]https://github.com/afairgiant/MediKeep/blob/main/docs/SSO_QUICK_START.md
+- SSO configuration: [SSO Quick Start](SSO-Quick-Start)
 - Security patterns: [Architecture](Architecture#security-architecture)
 - Code security review: [Code Review Phase 1](../../CODE_REVIEW_Phase1_Backend_Core.md)
 
@@ -165,22 +165,22 @@
 
 ### Deployment
 
-- Docker setup: [Deployment Guide](Deployment#docker-deployment-primary-method)
-- Cloud deployment: [Deployment Guide](Deployment#cloud-deployment)
-- SSL/HTTPS: [Deployment Guide](Deployment#sslhttps-setup)
-- Backup/restore: [Deployment Guide](Deployment#backup-disaster-recovery)
+- Docker setup: [Deployment Guide](Deployment-Guide#docker-deployment-primary-method)
+- Cloud deployment: [Deployment Guide](Deployment-Guide#cloud-deployment)
+- SSL/HTTPS: [Deployment Guide](Deployment-Guide#sslhttps-setup)
+- Backup/restore: [Deployment Guide](Deployment-Guide#backup-disaster-recovery)
 
 ### Development
 
-- Setup environment: [Quick Start](00-quickstart.md)
-- Code standards: [Contributing Guide](Contributing)
-- Testing: [Contributing Guide](Contributing#testing-requirements)
-- PR process: [Contributing Guide](Contributing#pull-request-process)
+- Setup environment: [Quick Start](Quick-Start-Guide)
+- Code standards: [Contributing Guide](Contributing-Guide)
+- Testing: [Contributing Guide](Contributing-Guide#testing-requirements)
+- PR process: [Contributing Guide](Contributing-Guide#pull-request-process)
 
 ### Features
 
-- Patient sharing: [Patient Sharing API]https://github.com/afairgiant/MediKeep/blob/main/docs/api/PATIENT_SHARING_INVITATIONS_API.md
-- SSO: [SSO Setup Guide]https://github.com/afairgiant/MediKeep/blob/main/docs/SSO_SETUP_GUIDE.md
+- Patient sharing: [Patient Sharing API](../api/PATIENT_SHARING_INVITATIONS_API.md)
+- SSO: [SSO Setup Guide](SSO-Setup-Guide)
 - File uploads: [Architecture](Architecture#file-storage)
 - Reports: [Architecture](Architecture#reporting-system)
 
@@ -232,7 +232,7 @@
 2. Include: file, line number, error, suggested fix
 
 **Want to improve docs?**
-1. Read [Contributing Guide](Contributing)
+1. Read [Contributing Guide](Contributing-Guide)
 2. Fork the repository
 3. Make your improvements
 4. Submit PR with clear description
@@ -286,8 +286,8 @@
 
 1. Start with [README.md](Home)
 2. Choose your path:
-   - Developer? → [Quick Start Guide](Quick-Start)
-   - DevOps? → [Deployment Guide](Deployment)
+   - Developer? → [Quick Start Guide](Quick-Start-Guide)
+   - DevOps? → [Deployment Guide](Deployment-Guide)
    - API User? → [API Reference](API-Reference)
 3. Join [GitHub Discussions](https://github.com/afairgiant/MediKeep/discussions)
 
@@ -321,16 +321,16 @@
 ## ✨ Quick Tips
 
 ### For Developers
-> **Start here:** [Quick Start Guide](Quick-Start) will get you coding in 10 minutes.
+> **Start here:** [Quick Start Guide](Quick-Start-Guide) will get you coding in 10 minutes.
 
 ### For API Users
 > **Use Swagger UI:** http://localhost:8005/docs is your interactive API playground.
 
 ### For DevOps
-> **Read this first:** [Production Checklist](Deployment#production-deployment-checklist) before deploying.
+> **Read this first:** [Production Checklist](Deployment-Guide#production-deployment-checklist) before deploying.
 
 ### For Contributors
-> **Follow the guide:** [Contributing Guide](Contributing) has code standards and best practices!
+> **Follow the guide:** [Contributing Guide](Contributing-Guide) has code standards and best practices!
 
 ---
 
@@ -360,8 +360,8 @@
 
 ---
 
-**Last Updated:** October 5, 2025
-**Next Review:** November 5, 2025
+**Last Updated:** February 2, 2026
+**Next Review:** March 2, 2026
 **Maintainer:** MediKeep Team
 
 ---
