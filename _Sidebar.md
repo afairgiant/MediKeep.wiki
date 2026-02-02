@@ -1,28 +1,53 @@
 # MediKeep Wiki
 
-## 🏠 Main
-* **[Home](Home)** - Wiki homepage
+## 🏠 Home
+* **[Home](Home)**
+* **[Documentation Index](Documentation-Index)**
 
 ---
 
-## 📚 Documentation
+## 📚 Getting Started
+* **[Quick Start Guide](Quick-Start)**
+  * Development Setup
+  * Docker Setup
+  * Troubleshooting
 
-### 👨‍💻 Developer Guide
-* **[Developer Guide](Developer-Guide)** - Overview
-* [Quick Start](Quick-Start)
-* [Architecture](Architecture)
-* [API Reference](API-Reference)
-* [Database Schema](Database-Schema)
-* [Deployment](Deployment)
-* [Contributing](Contributing)
-* [Documentation Index](Documentation-Index)
+---
 
-### 👤 User Guide
-* **[User Guide](User-Guide)** - *Coming soon*
+## 🏗️ Core Documentation
+* **[Architecture](Architecture)**
+  * System Overview
+  * Frontend Architecture
+  * Backend Architecture
+  * Database Design
 
-### ❓ Help & Support
-* **[FAQ](FAQ)** - *Coming soon*
-* **[Troubleshooting](Troubleshooting)** - *Coming soon*
+* **[API Reference](API-Reference)**
+  * Authentication
+  * Endpoints
+  * Request/Response
+
+* **[Database Schema](Database-Schema)**
+  * Tables Reference
+  * Relationships
+  * Migrations
+
+---
+
+## 🚀 Deployment
+* **[Deployment Guide](Deployment)**
+  * Docker Deployment
+  * Cloud Deployment
+  * Configuration
+  * Security
+
+---
+
+## 🤝 Contributing
+* **[Contributing Guide](Contributing)**
+  * Code Standards
+  * Development Workflow
+  * Testing
+  * Pull Requests
 
 ---
 
@@ -30,4 +55,3 @@
 * [Main Repository](https://github.com/afairgiant/MediKeep)
 * [Issues](https://github.com/afairgiant/MediKeep/issues)
 * [Discussions](https://github.com/afairgiant/MediKeep/discussions)
-* [Docker Image](https://github.com/afairgiant/MediKeep/pkgs/container/medikeep)
