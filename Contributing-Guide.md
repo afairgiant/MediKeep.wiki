@@ -646,7 +646,7 @@ npm run test:ui                     # Vitest UI (interactive)
 
 ### Key Files
 
-- **[README.md](Home)** - Project overview
+- **[README.md](Developer-Guide)** - Project overview
 - **[Architecture Guide](Architecture)** - System architecture
 - **[Database Schema](Database-Schema)** - Database reference
 - **[Deployment Guide](Deployment-Guide)** - Production deployment

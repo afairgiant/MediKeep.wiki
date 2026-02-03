@@ -1,22 +1,27 @@
 # Navigation
 
-### Getting Started
+### Welcome
 - [[Home|Home]]
-- [[Documentation Index|Documentation-Index]]
-- [[Quick Start Guide|Quick-Start-Guide]]
 
-### Technical Documentation
+### Users
+- [[User Guide|User-Guide]]
+- [[Installation Guide|Installation-Guide]]
+- [[FAQ|FAQ]]
+
+### Developers
+- [[Developer Guide|Developer-Guide]]
+- [[Quick Start Guide|Quick-Start-Guide]]
 - [[Architecture|Architecture]]
 - [[API Reference|API-Reference]]
 - [[Database Schema|Database-Schema]]
+- [[Contributing Guide|Contributing-Guide]]
 
 ### Operations
 - [[Deployment Guide|Deployment-Guide]]
-- [[Contributing Guide|Contributing-Guide]]
-
-### Features
 - [[SSO Quick Start|SSO-Quick-Start]]
 - [[SSO Setup Guide|SSO-Setup-Guide]]
+
+### Features
 - [[Patient Sharing API|Patient-Sharing-API]]
 - [[Patient Sharing Workflow|Patient-Sharing-Workflow]]
 

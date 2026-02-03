@@ -26,7 +26,7 @@
 
 | Document | Description | Size | Status |
 |----------|-------------|------|--------|
-| **[README](Home)** | Master index for all developer docs | 12 KB | ✅ Complete |
+| **[README](Developer-Guide)** | Master index for all developer docs | 12 KB | ✅ Complete |
 | **[00. Quick Start](Quick-Start-Guide)** | Get up and running in 10 minutes | 14 KB | ✅ Excellent (98%) |
 | **[01. Architecture](Architecture)** | System design and architecture | 5.8 KB | ✅ Complete |
 | **[02. API Reference](API-Reference)** | API endpoint documentation | 30 KB | ✅ Excellent (95%) |
@@ -45,7 +45,7 @@
 
 | Document | Description | Size |
 |----------|-------------|------|
-| **[README](Home)** | Project overview and quick start | 7.2 KB |
+| **[README](Developer-Guide)** | Project overview and quick start | 7.2 KB |
 
 ---
 
@@ -70,7 +70,7 @@
 ### New Developers
 
 **Start here in order:**
-1. [README.md](Home) - Project overview
+1. [README.md](Developer-Guide) - Project overview
 2. [Quick Start Guide](Quick-Start-Guide) - Get environment running
 3. [Architecture Overview](Architecture) - Understand the system
 4. [Contributing Guide](Contributing-Guide) - Development workflow
@@ -260,7 +260,7 @@
 
 **Can't find something?**
 - Search this index
-- Check [Developer Guide README](Home)
+- Check [Developer Guide README](Developer-Guide)
 - Browse the Quick Start guide
 
 **Documentation is wrong?**
@@ -284,7 +284,7 @@
 
 ### For New Users
 
-1. Start with [README.md](Home)
+1. Start with [README.md](Developer-Guide)
 2. Choose your path:
    - Developer? → [Quick Start Guide](Quick-Start-Guide)
    - DevOps? → [Deployment Guide](Deployment-Guide)

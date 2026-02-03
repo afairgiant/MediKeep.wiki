@@ -2265,7 +2265,7 @@ If issues persist:
 
 ## Additional Resources
 
-- **Main README**: [README.md](Home)
+- **Main README**: [README.md](Developer-Guide)
 - **Backup CLI Guide**: [README_BACKUP_CLI.md](../../app/scripts/README_BACKUP_CLI.md)
 - **SSO Setup**: [SSO_SETUP_GUIDE.md](SSO-Setup-Guide)
 - **SSO Quick Start**: [SSO_QUICK_START.md](SSO-Quick-Start)
