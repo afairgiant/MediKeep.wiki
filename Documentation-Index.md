@@ -58,9 +58,7 @@
 | **SSO Quick Start** | Google/GitHub SSO setup | [../SSO_QUICK_START.md](SSO-Quick-Start) |
 | **SSO Setup Guide** | Detailed SSO configuration | [../SSO_SETUP_GUIDE.md](SSO-Setup-Guide) |
 | **SSO Technical Overview** | SSO architecture | [../SSO_TECHNICAL_OVERVIEW.md](../SSO_TECHNICAL_OVERVIEW.md) |
-| **Patient Sharing API** | Patient sharing endpoints | [../api/PATIENT_SHARING_INVITATIONS_API.md](../api/PATIENT_SHARING_INVITATIONS_API.md) |
 | **Patient Sharing Examples** | Usage examples | [../examples/PATIENT_SHARING_EXAMPLES.md](../examples/PATIENT_SHARING_EXAMPLES.md) |
-| **Patient Share Workflow** | Sharing workflow diagram | [../workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md](../workflows/PATIENT_SHARE_INVITATION_WORKFLOW.md) |
 | **Bind Mount Permissions** | Docker volume permissions | [../BIND_MOUNT_PERMISSIONS.md](../BIND_MOUNT_PERMISSIONS.md) |
 
 ---
@@ -165,10 +163,9 @@
 
 ### Deployment
 
-- Docker setup: [Deployment Guide](Deployment-Guide#docker-deployment-primary-method)
-- Cloud deployment: [Deployment Guide](Deployment-Guide#cloud-deployment)
+- Docker setup: [Deployment Guide](Deployment-Guide#docker-deployment-recommended)
 - SSL/HTTPS: [Deployment Guide](Deployment-Guide#sslhttps-setup)
-- Backup/restore: [Deployment Guide](Deployment-Guide#backup-disaster-recovery)
+- Backup/restore: [Deployment Guide](Deployment-Guide#backup--disaster-recovery)
 
 ### Development
 
@@ -179,10 +176,8 @@
 
 ### Features
 
-- Patient sharing: [Patient Sharing API](../api/PATIENT_SHARING_INVITATIONS_API.md)
+- Patient sharing: [API Reference - Sharing](API-Reference#10-sharing--collaboration)
 - SSO: [SSO Setup Guide](SSO-Setup-Guide)
-- File uploads: [Architecture](Architecture#file-storage)
-- Reports: [Architecture](Architecture#reporting-system)
 
 ---
 
@@ -356,7 +351,6 @@
 - Community wiki
 - Multilingual support
 - Advanced troubleshooting
-- Performance tuning guide
 
 ---
 

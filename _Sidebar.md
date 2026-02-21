@@ -8,6 +8,9 @@
 - [[Installation Guide|Installation-Guide]]
 - [[FAQ|FAQ]]
 
+### Administrators
+- [[Admin Guide|Admin-Guide]]
+
 ### Developers
 - [[Developer Guide|Developer-Guide]]
 - [[Quick Start Guide|Quick-Start-Guide]]
@@ -22,8 +25,8 @@
 - [[SSO Setup Guide|SSO-Setup-Guide]]
 
 ### Features
-- [[Patient Sharing API|Patient-Sharing-API]]
-- [[Patient Sharing Workflow|Patient-Sharing-Workflow]]
+- [[Paperless Integration|Paperless-Integration]]
+- [[Lab Result Parsing|Lab-Result-Parsing]]
 
 ---
 

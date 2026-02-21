@@ -57,8 +57,7 @@ This comprehensive documentation will help you understand, develop, and contribu
 **→ Deploy to production**
 
 - Follow: [Deployment Guide](Deployment-Guide)
-- Docker: [Docker Deployment](Deployment-Guide#docker-deployment-primary-method)
-- Cloud: [Cloud Deployment](Deployment-Guide#cloud-deployment)
+- Docker: [Docker Deployment](Deployment-Guide#docker-deployment-recommended)
 
 **→ Contribute code**
 
