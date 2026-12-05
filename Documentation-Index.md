@@ -33,6 +33,7 @@
 | **[03. Database Schema](Database-Schema)** | Complete database reference | 70 KB | ✅ Outstanding (97%) |
 | **[04. Deployment](Deployment-Guide)** | Production deployment guide | 55 KB | ✅ Complete |
 | **[05. Development Guide](Contributing-Guide)** | Development guide and best practices | 14 KB | ✅ Complete (95%) |
+| **[MCP Server Design](mcp-design.md)** | MCP (AI agent access) design and security model | 10 KB | In progress (preview) |
 
 **Total:** 201 KB across 7 files | **Accuracy:** 95% ✅
 

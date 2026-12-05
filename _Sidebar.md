@@ -27,6 +27,7 @@
 ### Features
 - [[Paperless Integration|Paperless-Integration]]
 - [[Lab Result Parsing|Lab-Result-Parsing]]
+- [[MCP Integration|MCP-Integration]]
 
 ---
 
